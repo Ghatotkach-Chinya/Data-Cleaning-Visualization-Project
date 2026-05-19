@@ -1,0 +1,14 @@
+Customer_ID,Product,Sales,Quantity,Region,Date
+101,Laptop,55000,2,West,15-01-2025
+102,Phone,25000,1,East,18-01-2025
+103,Tablet,15000,3,North,10-02-2025
+104,Monitor,12000,2,South,14-02-2025
+105,Laptop,60000,1,West,05-03-2025
+106,Phone,,2,East,11-03-2025
+107,Tablet,17000,1,North,21-03-2025
+108,Monitor,11000,2,South,02-04-2025
+109,Laptop,58000,1,West,12-04-2025
+110,Phone,27000,2,East,18-04-2025
+110,Phone,27000,2,East,18-04-2025
+111,Tablet,16500,1,North,05-05-2025
+112,Monitor,130000,1,South,12-05-2025
